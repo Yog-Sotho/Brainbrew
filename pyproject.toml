@@ -66,6 +66,11 @@ train = [
 pii = [
     "presidio-analyzer>=2.2",
 ]
+# Optional CFG helpers; binary input additionally needs Capstone.
+cfg = [
+    "networkx>=3.4",
+    "capstone>=5.0",
+]
 
 [dependency-groups]
 dev = [
@@ -93,7 +98,7 @@ Issues = "https://github.com/Yog-Sotho/Brainbrew/issues"
 brainbrew = "cli:main"
 
 [tool.setuptools]
-py-modules = ["app", "cli", "config", "orchestrator"]
+py-modules = ["app", "cli", "config", "orchestrator", "cfg_extractor"]
 packages = ["engine", "pipeline", "publish", "training", "ui"]
 
 # ── uv ───────────────────────────────────────────────────────────────────────
